@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.Toolkit.Win32.UI.Controls" Version="3.0.0-preview" />
+    <PackageReference Include="Microsoft.Toolkit.Win32.UI.Controls" Version="3.0.2" />
   </ItemGroup>
 
   <ItemGroup>
